@@ -85,3 +85,15 @@ test('cattle.html covers the theft, the denial, and the exchange', () => {
   const quotes = read('cattle.html').match(/<blockquote class="passage">/g) ?? [];
   assert.ok(quotes.length >= 2, 'cattle.html should quote at least two passages');
 });
+
+test('moly.html cites the Odyssey and names the moly', () => {
+  const html = read('moly.html');
+  const text = stripTags(html);
+  assert.ok(text.includes('moly'), 'moly.html does not name the moly');
+  assert.ok(text.includes('Kirke'), 'moly.html must use the Greek form Kirke');
+  const cites = html.match(/<cite>([\s\S]*?)<\/cite>/g) ?? [];
+  assert.ok(
+    cites.some((c) => /Odyssey/.test(c)),
+    'moly.html must cite the Odyssey',
+  );
+});
