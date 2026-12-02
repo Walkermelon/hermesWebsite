@@ -11,7 +11,7 @@ export function buildNav(currentFile) {
 export function buildFooter() {
   return [
     '<footer>',
-    '<p class="byline">NAME_EID_PLACEHOLDER</p>',
+    '<p class="byline">Walker Jackson &middot; UT EID wj4658</p>',
     '<p class="footer-note">',
     'Final project, introduction to Greek and Roman mythology. ',
     'All ancient passages quoted from public-domain translations; ',

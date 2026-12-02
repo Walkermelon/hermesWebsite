@@ -1,14 +1,14 @@
 // Single source of truth for navigation order and page titles.
 // Imported by js/chrome.js (browser) and tests/ (node).
 export const SCREENS = [
-  { file: 'index.html',      nav: 'Home',       title: 'Hermes: The Messenger God',       episode: false },
-  { file: 'birth.html',      nav: 'Birth',      title: 'Born in a Cave on Kyllene',       episode: true  },
-  { file: 'cattle.html',     nav: 'The Theft',  title: 'The Cattle and the Lyre',         episode: true  },
-  { file: 'art.html',        nav: 'The Gear',   title: 'Reading the Attributes',          episode: true  },
-  { file: 'moly.html',       nav: 'The Moly',   title: 'Holding the Human Shape',         episode: true  },
-  { file: 'souls.html',      nav: 'The Dead',   title: 'Leading the Souls',               episode: true  },
-  { file: 'argos.html',      nav: 'Argos',      title: 'Argeiphontes',                    episode: true  },
-  { file: 'wrapup.html',     nav: 'Wrap-up',    title: 'One Job After All',               episode: false },
-  { file: 'commentary.html', nav: 'Commentary', title: 'Project Commentary',              episode: false },
-  { file: 'sources.html',    nav: 'Sources',    title: 'Ancient Sources and Translations', episode: false },
+  { file: 'index.html',      nav: 'Home',       title: 'Hermes: The Messenger God',       episode: false, description: "Hermes held jobs that look unrelated: thief, herald, inventor, guide of the dead. This site argues they are one job - he is the god who crosses lines no one else may cross." },
+  { file: 'birth.html',      nav: 'Birth',      title: 'Born in a Cave on Kyllene',       episode: true, description: "Hermes is born in a hidden cave on Mount Kyllene, outside Olympos and outside legitimacy, and the Homeric Hymn calls him a thief at the gates before he can walk." },
+  { file: 'cattle.html',     nav: 'The Theft',  title: 'The Cattle and the Lyre',         episode: true, description: "Hermes steals Apollo’s cattle and reverses their hoofprints so the trail reads backwards, then turns the quarrel into the first bargain of his career." },
+  { file: 'art.html',        nav: 'The Gear',   title: 'Reading the Attributes',          episode: true, description: "An Attic red-figure lekythos from the Metropolitan Museum, with clickable points on the petasos, kerykeion, winged sandals and chlamys - the equipment of a boundary-crosser." },
+  { file: 'moly.html',       nav: 'The Moly',   title: 'Holding the Human Shape',         episode: true, description: "Kirke unmakes the line between a man and an animal. Hermes meets Odysseus on the road and hands him the moly, the plant that holds the human shape in place." },
+  { file: 'souls.html',      nav: 'The Dead',   title: 'Leading the Souls',               episode: true, description: "In Odyssey 24 Hermes leads the suitors’ souls to the meadow of asphodel with the same golden wand that moves sleepers between sleeping and waking." },
+  { file: 'argos.html',      nav: 'Argos',      title: 'Argeiphontes',                    episode: true, description: "Hermes kills Argos Panoptes, the watcher with eyes over his whole body - and the Greek source says he throws a stone only because stealth had already failed." },
+  { file: 'wrapup.html',     nav: 'Wrap-up',    title: 'One Job After All',               episode: false, description: "The six crossings gathered together, tested against the stone herms that stood in Athenian doorways and the panic when they were defaced in 415 BCE." },
+  { file: 'commentary.html', nav: 'Commentary', title: 'Project Commentary',              episode: false, description: "How this project was conceived and built: the thesis, the citations I got wrong and corrected, the Ovid decision, and a disclosure of AI assistance." },
+  { file: 'sources.html',    nav: 'Sources',    title: 'Ancient Sources and Translations', episode: false, description: "Every ancient passage quoted on this site, with precise line numbers and the public-domain translation it came from." },
 ];
