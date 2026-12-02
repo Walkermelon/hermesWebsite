@@ -98,6 +98,35 @@ Also confirmed in this block: he "cut off from the herd fifty loud-lowing
 kine", so the number fifty is sound. Evelyn-White renders the epithet here as
 "slayer of Argus".
 
+### hymn-tortoise
+
+- **Work:** *Homeric Hymn* 4 (*to Hermes*) 28–38
+- **Translator:** Hugh G. Evelyn-White, 1914 (public domain)
+- **Source consulted:** https://www.theoi.com/Text/HomericHymns2.html
+- **Verified:** yes — exact. Block marker `[28]`, next marker `[39]`.
+- **NEW:** not in the design spec. Kept because the line about indoors and
+  outdoors is the thesis in miniature, spoken to an animal Hermes is about to
+  kill.
+- **Text:**
+  > Hail, comrade of the feast, lovely in shape, sounding at the dance! With
+  > joy I meet you! […] It is better to be at home: harm may come out of
+  > doors. Living, you shall be a spell against mischievous witchcraft; but if
+  > you die, then you shall make sweetest song.
+
+### hymn-lyre-made
+
+- **Work:** *Homeric Hymn* 4 (*to Hermes*) 39–61
+- **Translator:** Hugh G. Evelyn-White, 1914 (public domain)
+- **Source consulted:** https://www.theoi.com/Text/HomericHymns2.html
+- **Verified:** yes — exact. Block marker `[39]`, next marker `[62]`.
+- **Text:**
+  > Thus speaking, he took up the tortoise in both hands and went back into
+  > the house carrying his charming toy. Then he cut off its limbs and scooped
+  > out the marrow of the mountain-tortoise with a scoop of grey iron. […] He
+  > cut stalks of reed to measure and fixed them, fastening their ends across
+  > the back and through the shell of the tortoise, and then stretched ox hide
+  > all over it by his skill.
+
 ### hymn-denial
 
 - **Work:** *Homeric Hymn* 4 (*to Hermes*) 260–277

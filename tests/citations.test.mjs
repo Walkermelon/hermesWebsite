@@ -76,3 +76,12 @@ test('every cited work is recorded in docs/verified-citations.md', () => {
     }
   }
 });
+
+test('cattle.html covers the theft, the denial, and the exchange', () => {
+  const text = stripTags(read('cattle.html'));
+  for (const beat of ['lyre', 'tortoise', 'Apollo']) {
+    assert.ok(text.includes(beat), `cattle.html does not mention ${beat}`);
+  }
+  const quotes = read('cattle.html').match(/<blockquote class="passage">/g) ?? [];
+  assert.ok(quotes.length >= 2, 'cattle.html should quote at least two passages');
+});
