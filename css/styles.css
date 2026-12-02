@@ -1,0 +1,107 @@
+/* Display face, self-hosted — no external request. SIL OFL, see fonts/. */
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("../fonts/cormorant-garamond-600.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Palette drawn from Attic pottery: clay ground, slip-dark ink. */
+:root {
+  --ground: #f4efe6;
+  --ground-raised: #fbf8f2;
+  --ink: #241a14;
+  --ink-soft: #5c4a3d;
+  --terracotta: #a8431c;
+  --rule: #d8cdbb;
+  --measure: 34rem;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: Charter, "Bitstream Charter", "Iowan Old Style", Georgia, serif;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+h1, h2, h3, .nav-list, .kicker {
+  font-family: "Cormorant Garamond", Palatino, "Palatino Linotype", Georgia, serif;
+}
+
+/* Only the 600 weight is self-hosted, so headings must not ask for 700. */
+h1, h2, h3 { font-weight: 600; }
+h1 { font-size: clamp(1.9rem, 1.3rem + 2.4vw, 3rem); line-height: 1.12; margin: 0 0 1rem; }
+h2 { font-size: clamp(1.3rem, 1.1rem + 0.9vw, 1.7rem); margin: 2.5rem 0 0.6rem; }
+
+main {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 4rem;
+}
+
+a { color: var(--terracotta); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+
+/* Navigation */
+nav { border-bottom: 1px solid var(--rule); background: var(--ground-raised); }
+.nav-list {
+  display: flex; flex-wrap: wrap; gap: 0.25rem 1.1rem;
+  max-width: 60rem; margin: 0 auto; padding: 0.85rem 1.25rem; list-style: none;
+}
+.nav-list a { text-decoration: none; font-size: 0.95rem; letter-spacing: 0.02em; }
+.nav-list a:hover { text-decoration: underline; }
+.nav-list a[aria-current="page"] { color: var(--ink); font-weight: 600; border-bottom: 2px solid var(--terracotta); }
+
+/* Primary source quotations — always visually separable from narration. */
+blockquote.passage {
+  margin: 1.8rem 0;
+  padding: 0.2rem 0 0.2rem 1.25rem;
+  border-left: 3px solid var(--terracotta);
+  font-size: 1.05rem;
+}
+blockquote.passage p { margin: 0 0 0.6rem; }
+blockquote.passage cite {
+  display: block;
+  font-size: 0.85rem; font-style: normal; color: var(--ink-soft);
+  letter-spacing: 0.02em;
+}
+
+/* The boundary element — identical on all six episode screens. */
+.boundary {
+  margin: 3rem 0 0;
+  padding: 1.4rem 1.5rem;
+  background: var(--ground-raised);
+  border-top: 3px solid var(--terracotta);
+}
+.boundary h2 {
+  margin: 0 0 0.5rem;
+  font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.14em;
+  color: var(--terracotta); font-family: inherit;
+}
+.boundary p { margin: 0; }
+
+.kicker { color: var(--ink-soft); font-size: 1.05rem; margin: 0 0 1.5rem; }
+.greek { font-style: italic; }
+
+footer {
+  border-top: 1px solid var(--rule);
+  max-width: 60rem; margin: 3rem auto 0; padding: 1.5rem 1.25rem 3rem;
+  font-size: 0.85rem; color: var(--ink-soft);
+}
+.byline { font-weight: 600; color: var(--ink); margin: 0 0 0.4rem; }
+
+:focus-visible { outline: 3px solid var(--terracotta); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+@media print {
+  nav, .hotspot { display: none; }
+  body { background: #fff; color: #000; }
+  main { max-width: none; }
+}
