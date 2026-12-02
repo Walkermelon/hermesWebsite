@@ -21,3 +21,10 @@ export const EPISODES = [
   'birth.html', 'cattle.html', 'art.html',
   'moly.html', 'souls.html', 'argos.html',
 ];
+
+// Pages still carrying only their generated stub are marked data-stub="true"
+// so content audits skip them instead of failing for work not yet done.
+// tests/final.test.mjs asserts that NO page still carries the marker, so a
+// stub cannot survive to the finished site.
+export const isStub = (file) => /<body[^>]*data-stub="true"/.test(read(file));
+export const writtenEpisodes = () => EPISODES.filter((f) => !isStub(f));
