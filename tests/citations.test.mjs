@@ -97,3 +97,18 @@ test('moly.html cites the Odyssey and names the moly', () => {
     'moly.html must cite the Odyssey',
   );
 });
+
+test('souls.html cites Odyssey 24 and handles the psychopompos title carefully', () => {
+  const html = read('souls.html');
+  const text = stripTags(html);
+  assert.ok(/rhabdos|wand|staff/i.test(text), 'souls.html should discuss the golden wand');
+  const cites = html.match(/<cite>([\s\S]*?)<\/cite>/g) ?? [];
+  assert.ok(cites.some((c) => /Odyssey/.test(c) && /24/.test(c)), 'souls.html must cite Odyssey 24');
+  // The title psychopompos is later than Homer; if used, it must be flagged as such.
+  if (/psychopompos/i.test(text)) {
+    assert.ok(
+      /later|not Homeric|post-Homeric|title/i.test(text),
+      'souls.html uses "psychopompos" without noting it is a later title',
+    );
+  }
+});
