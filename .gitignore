@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+*.log
+
+# Execution scratch (ledger, task briefs, review packages) — not part of the site.
+.superpowers/
