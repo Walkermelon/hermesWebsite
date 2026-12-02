@@ -60,3 +60,17 @@ test('the Greek forms are actually used', () => {
     );
   }
 });
+
+test('argos.html separates the Greek source from the Roman one', () => {
+  const html = read('argos.html');
+  const text = stripTags(html);
+  assert.ok(text.includes('Argos Panoptes'), 'introduce the watcher as Argos Panoptes');
+  assert.ok(text.includes('Argeiphontes'), 'the epithet is the point of this screen');
+  assert.ok(/Roman/.test(text), 'the page must mark Ovid as Roman');
+  // Mercury may appear here, but only while discussing Ovid.
+  if (/Mercury/.test(text)) {
+    assert.ok(/Ovid/.test(text), 'Mercury may only appear alongside Ovid');
+  }
+  const cites = html.match(/<cite>([\s\S]*?)<\/cite>/g) ?? [];
+  assert.ok(cites.some((c) => /Apollodoros/.test(c)), 'must cite Apollodoros');
+});

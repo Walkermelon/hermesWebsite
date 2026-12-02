@@ -84,6 +84,20 @@ blockquote.passage cite {
 }
 .boundary p { margin: 0; }
 
+/* Methodological aside — reads as commentary on sources, not as narrative. */
+.source-note {
+  margin: 2.5rem 0;
+  padding: 0.2rem 0 0.2rem 1.25rem;
+  border-left: 2px dashed var(--rule);
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+}
+.source-note h2 {
+  margin: 0 0 0.5rem;
+  font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.12em;
+  color: var(--ink-soft); font-family: inherit;
+}
+
 .kicker { color: var(--ink-soft); font-size: 1.05rem; margin: 0 0 1.5rem; }
 .greek { font-style: italic; }
 
