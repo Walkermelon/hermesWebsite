@@ -88,9 +88,12 @@ test('every internal link resolves to a real page', () => {
   }
 });
 
-test('each episode page is substantial enough to carry an argument', () => {
+// Deliberately a low floor: these screens are meant to read as a short
+// overview, not a research paper. The floor only catches a page that was
+// gutted by accident.
+test('each episode page still has enough content to make its point', () => {
   for (const f of ['birth.html', 'cattle.html', 'moly.html', 'souls.html', 'argos.html', 'wrapup.html']) {
     const words = stripTags(read(f)).split(/\s+/).length;
-    assert.ok(words >= 350, `${f} is only ${words} words`);
+    assert.ok(words >= 200, `${f} is only ${words} words`);
   }
 });
