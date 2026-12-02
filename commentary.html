@@ -6,7 +6,7 @@
   <title>Project Commentary — Hermes: The Messenger God</title>
   <link rel="stylesheet" href="css/styles.css">
 </head>
-<body data-screen="commentary" data-stub="true">
+<body data-screen="commentary">
   <noscript>
     <ul class="nav-list">
       <li><a href="index.html">Home</a></li>
@@ -23,6 +23,144 @@
   </noscript>
   <main>
     <h1>Project Commentary</h1>
+    <p class="kicker">Walker Jackson — how this project was conceived, built,
+      and argued.</p>
+
+    <section class="source-note">
+      <h2>Note to the teaching team</h2>
+      <p>This commentary includes a disclosure of AI assistance in the final
+        section. I have tried to be exact about what was mine and what was
+        not, rather than vague in either direction.</p>
+    </section>
+
+    <h2>How I arrived at the question</h2>
+    <p>I started with Hermes because he was the god I could not summarize. I
+      could say what Athena was for, or Poseidon, in a sentence each. With
+      Hermes I kept producing a list — messenger, thief, inventor, guide of
+      the dead, patron of travellers and merchants — and the list did not
+      explain itself. My first outline was organized by episode, which is to
+      say it was organized by the list: a screen on the birth, a screen on the
+      cattle theft, a screen on the moly, and so on. It would have been a
+      competent book report.</p>
+
+    <p>The project only became an argument when I asked what the episodes had
+      in common rather than what each one contained. The answer I landed on is
+      the thesis of the site: that Hermes' scattered offices are one office,
+      and that the thing he is actually the god of is crossing — property
+      lines, the human/animal line, the living/dead line, the line between
+      Olympos and a beach on Ogygia. Once I had that, the structure that had
+      been a list of chapters became a sequence of proofs, and I added the
+      repeated "The boundary crossed" section at the end of each episode
+      screen so a reader assembles the pattern before I state it.</p>
+
+    <h2>Building it</h2>
+    <p>I wrote the site as plain HTML, CSS and a little JavaScript, with no
+      framework and no build step, so that it would still work in five years
+      and so that nothing between me and the page needed explaining. It is ten
+      screens: a home page that states the thesis, six episode screens, a
+      wrap-up, this commentary, and a sources page.</p>
+
+    <p>The one genuinely interactive piece is the art screen, where an Attic
+      red-figure lekythos from the Metropolitan Museum's open-access
+      collection carries four clickable points — the petasos, the kerykeion,
+      the winged sandals, the chlamys. I chose that vase specifically because
+      the Museum's own subject tag for it is "Hermes" and nothing else, which
+      meant a single unobstructed figure wearing all four attributes.</p>
+
+    <p>I also wrote a set of automated checks that run against the finished
+      pages rather than against any code: they fail the build if an episode
+      screen has no cited passage, if a citation names no translator, if a
+      work quoted on a screen is missing from the sources page, or if a Roman
+      name form has leaked into my own prose. That last check was a way of
+      holding myself to the rubric's warning about Greek and Roman names
+      mechanically instead of by vigilance.</p>
+
+    <h2>Where it got difficult</h2>
+    <p><strong>Citations were the real work, and I got several wrong.</strong>
+      I wrote my outline from memory and then checked every line number
+      against the actual public-domain translations before quoting anything.
+      Five citations did not survive the check. I had described the sandals
+      Hermes weaves in the <em>Homeric Hymn</em> as myrtle twigs; the text
+      says he mixed tamarisk <em>and</em> myrtle. I had cited the settlement
+      with Apollo as one passage when it is two, the lyre changing hands at
+      4.496–502 and the golden staff arriving some twenty lines later. My
+      <em>Odyssey</em> citation for the moly straddled two sections and ended
+      mid-passage. Worst, I had Argos with a hundred eyes, which is not what
+      Apollodoros says at all — he has eyes over his whole body, and Hermes
+      kills him with a thrown stone rather than by lulling him to sleep. The
+      hundred eyes and the lullaby both come from Ovid. I kept a record of
+      every correction, which is in the project repository.</p>
+
+    <p><strong>The Argos screen forced a decision about sources.</strong> The
+      version of that story I actually knew — pipes, sleep, beheading — turns
+      out to be Roman, from Ovid's <em>Metamorphoses</em>, where the god is
+      called Mercury. I could have told the good version and cited Apollodoros
+      underneath it, and I suspect nobody would have noticed. Instead the
+      screen leads with the Greek account and names Ovid explicitly as a later
+      Roman elaboration, in a separate marked aside. Doing it that way cost me
+      the better story and changed my reading of the episode: in Apollodoros,
+      Hermes resorts to a stone only because a bystander had already given him
+      away, which makes the episode about the failure of stealth rather than
+      about sleep. That reading is more interesting than the one I started
+      with, and I would not have found it if I had used the familiar version.</p>
+
+    <p><strong>Spelling was fussier than I expected.</strong> I decided to use
+      Greek forms throughout — Kyllene, Kirke, Argos, Apollodoros — and gloss
+      the familiar Latinized form once. The complication is that the
+      translators I quote do not: Evelyn-White prints "Cyllene", Murray prints
+      "Circe", Frazer prints "Argus". Silently correcting a translator inside
+      quotation marks would misrepresent the source, so quotations are left
+      exactly as printed and the convention binds only my own writing. The
+      sources page says so, and my automated name check skips quoted text for
+      that reason.</p>
+
+    <p><strong>Project Gutenberg was down.</strong> It went offline for
+      maintenance for the whole period when I was checking citations, which is
+      where I had planned to get Evelyn-White and Murray. I used the Theoi
+      Classical Texts Library instead, which reproduces the same public-domain
+      translations and credits the translator on every page, and I recorded
+      which pages I consulted rather than leaving the provenance vague.</p>
+
+    <h2>Where it could go next</h2>
+    <p>The wrap-up uses the herms — the square pillars in Athenian doorways —
+      as evidence from outside the narrative tradition, and that is the part I
+      would most want to expand. A longer version could treat herms
+      archaeologically rather than through Thucydides alone, and could take up
+      Hermes Agoraios and the marketplace, where the link between the thief
+      and the god of honest exchange is strongest. I would also like to push
+      the art screen further: one vase supports an argument about attributes,
+      but a dozen would let me ask whether the iconography changes between
+      black-figure and red-figure, which is a question about the painters
+      rather than about the god.</p>
+
+    <h2>Disclosure: use of AI assistance</h2>
+    <p>I used Claude, an AI assistant, throughout this project, and I want to
+      be precise about the division of labour. The thesis is mine: I chose
+      Hermes, and the boundary-crossing argument came out of a conversation in
+      which I was asked what the episodes had in common and had to answer. The
+      AI proposed several possible framings and I selected this one over the
+      alternatives. It then drafted the prose on every screen, wrote the HTML,
+      CSS and JavaScript, found the vase in the Met's collection, and
+      performed the citation checking described above.</p>
+
+    <p>My own contribution was direction and judgement. I set the topic and
+      the screen plan, and chose the argument from the options put to me. Four
+      further decisions were presented to me as decisions and I made them: to
+      use Greek spellings throughout rather than the familiar Latinized ones;
+      to name Ovid openly as a Roman source on the Argos screen instead of
+      using his version quietly; to add the herms to the wrap-up as evidence
+      from outside the poems; and to require that every line number be checked
+      against a public-domain translation before it was allowed onto the site.
+      I then reviewed and revised the writing so that it says what I mean.
+      Where the drafted prose made a claim I could not stand behind, it was
+      changed or cut.</p>
+
+    <p>I am disclosing this in detail because a project arguing for care with
+      sources would be a poor place to be careless about my own. The
+      scholarship here is only as good as its citations, and the citations are
+      checkable: every passage names its translator and its line numbers, and
+      the record of what was corrected is in the repository alongside the
+      site.</p>
   </main>
   <script type="module" src="js/site.js"></script>
 </body>
